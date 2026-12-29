@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/readme/banner.svg" alt="ToneFlip for Members" width="100%">
+## ToneFlip for Members
 
 <br>
 
@@ -38,7 +38,7 @@
 
 指定したユーザーの投稿・コメントを、**ユーザーごとに3つの表示方法**から選べます。
 
-<img src="docs/readme/block-modes.svg" alt="非表示・ユーザー名のみ・ToneFlip の3つの表示方法" width="100%">
+## 非表示・ユーザー名のみ・ToneFlip の3つの表示方法
 
 | 操作 | できること |
 |---|---|
@@ -212,7 +212,7 @@ flowchart TD
 
 ## 📐 折りたたみ端末向けレイアウト
 
-<img src="docs/readme/foldable.svg" alt="左に一覧、右に詳細を並べる2画面レイアウト" width="100%">
+## 左に一覧、右に詳細を並べる2画面レイアウト
 
 ヒンジが横向きの半開き状態にも対応しています。
 
